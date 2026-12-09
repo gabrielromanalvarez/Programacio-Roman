@@ -10,7 +10,7 @@ for i in range(longitud):
 
 print("Benvingut al joc de Mastermind!")
 print("Els colors que pots utilitzar són: V (Vermell), B (Blau), G (Groc), E (Verd), T (Taronja), L (Lila).")
-print("Les pistes són: 'X' per a un color correcte en la posició correcta, 'O' per a un color correcte en la posició incorrecta, i '·' per a un color incorrecte.")
+print("Les pistes del codi secret són: 'X' per a un color correcte en la posició correcta, 'O' per a un color correcte en la posició incorrecta, i '·' per a un color incorrecte.")
 print("Tens", intents, "intents per endevinar el codi secret.\n")
 
 intentactual=1

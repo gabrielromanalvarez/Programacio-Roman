@@ -6,5 +6,8 @@ Cognoms - Roman
 Classe - 1r B
 Modalitat - Tecnologic
 
-Presentació:
+## Presentació:
 Me llamo Gabriel me gustan los deportes, los videojuegos y quiero aprender a programar.
+
+## Programes fets:
+1. Mastermind -> https://gabrielromanalvarez.pyscriptapps.com/broken-mode/latest/
